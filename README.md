@@ -1,5 +1,8 @@
 # Secure Backend Application
 
+> [!IMPORTANT]
+> **Migrated to Rust.** Since 1 December 2026 [Awesome LocalStack](https://github.com/slawekradzyminski/awesome-localstack) runs the Rust port [backend-rs](https://github.com/slawekradzyminski/backend-rs) (image `slawekradzyminski/backend-rs`) instead of this service. This Java repository is no longer developed; 3.25.2 is its last release.
+
 This is a secure backend application built with Spring Boot, featuring JWT authentication, PostgreSQL database, and
 ActiveMQ messaging.
 
